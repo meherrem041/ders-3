@@ -1,0 +1,15 @@
+﻿@model List<tapsiriq_3.Models.Product>
+
+<h2>Məhsullar</h2>
+
+<div style="display:flex; gap:20px;">
+
+    @foreach (var item in Model)
+    {
+        <div style="border:1px solid black; padding:15px; width:200px;">
+            <h3>@item.Title</h3>
+            <p><b>Qiymət:</b> @item.Price ₼</p>
+        </div>
+    }
+
+</div>
